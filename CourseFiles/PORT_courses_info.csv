@@ -1,0 +1,3 @@
+code,prereq,antirequestics,corequisite,special prereq,course name,description,compile result
+PORT101,return bool(True),'4U Portuguese' not in courses,False,true,Introduction to Portuguese 1,"Intensive drill in the fundamentals of grammar, comprehension, and speaking. Some reading, translation, and composition. The language laboratory is used as an integral part of the course.",True
+PORT102,"return bool(""PORT101"" in courses)",False,False,true,Introduction to Portuguese 2,"""A continuation of PORT10,""",True

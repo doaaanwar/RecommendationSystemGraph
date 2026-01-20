@@ -1,0 +1,6 @@
+code,prereq,antirequestics,corequisite,special prereq,course name,description,compile result
+CDNST101,return bool(True),False,False,true,Introduction to Canadian Studies,True,True
+CDNST201,return bool(True),False,False,True,The Indigenous Experience in Canada,True,True
+CDNST211,return bool(True),False,False,True,Canada: Conflict and Unity,"""An examination of the fundamental dynamics and tensions in Canadian nationhood, including the following oppositions: Indigenous-Settler; French-English; Center-Periphery; Federal-Provincial. Students will also examine the political and institutional strategies that have been used to mediate these oppositions.""",True
+CDNST212,return bool(True),False,False,true,Narratives of Canadian Identity,true,True
+CDNST244,return bool(level >= '2A'),False,False,true,Religion in Canada,"Canada is a multicultural and a multi-faith society. While Christians remain the majority, Canada is home to increasing numbers of Buddhists, Hindus, Sikhs, Jews, Muslims, and people with no religion. This course examines religious diversity in Canada, including topics such as religion and multiculturalism, human rights, and selected controversies.",True

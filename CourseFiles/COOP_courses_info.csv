@@ -1,0 +1,13 @@
+code,prereq,antirequestics,corequisite,special prereq,course name,description,compile result
+COOP1,return bool(True),False,False,true,Co,True,True
+COOP2,return bool(True),False,False,True,Co,True,True
+COOP3,return bool(True),False,False,"""Department Consent""",Co,"Supervised and evaluated (as specified by the student's faculty) work term employment in business, industry, government, education or social services.",True
+COOP4,return bool(True),False,False,true,Co,True,True
+COOP5,return bool(True),False,False,True,Co,True,True
+COOP6,return bool(True),False,False,True,Co,"Supervised and evaluated (as specified by the student's faculty) work term employment in business, industry, government, education or social services.",True
+COOP7,return bool(True),False,False,True,Co,"Supervised and evaluated (as specified by the student's faculty) work term employment in business, industry, government, education or social services.",True
+COOP8,return bool(True),False,False,true,Co,"Supervised and evaluated (as specified by the student's faculty) work term employment in business, industry, government, education or social services.",True
+COOP9,return bool(True),False,False,"""Department Consent""",Co,True,True
+COOP10,return bool(True),False,False,'Department Consent',Co,True,True
+COOP11,return bool(True),False,False,Department Consent,Co,"""Supervised and evaluated (as specified by the student's faculty) work term employment in business, industry, government, education or social services.""",True
+COOP12,return bool(True),False,False,True,Co,"Supervised and evaluated (as specified by the student's faculty) work term employment in business, industry, government, education or social services.",True

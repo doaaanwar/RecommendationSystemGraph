@@ -1,0 +1,6 @@
+code,prereq,antirequestics,corequisite,special prereq,course name,description,compile result
+CMW201,return bool(True),False,False,```python True ```,Worship Practicum 1,"Skills development and practice in planning and leading Christian worship, including such activities as choosing and accompanying hymns, song-leading, teaching new music, the use of instrumental music, reading scripture, leading prayer, movement, and gesture.",True
+CMW202,return bool(True),False,False,true,Worship Practicum 2,True,True
+CMW363,return bool(True),False,False,True,The Church's Song,"This course examines the origins of the music sung by the Christian church and its development up to the present. The course considers the Church's Song as theological, poetic, musical, cultural, and spiritual expression, and the use of songs in a variety of worship settings. Students will practice methods of song analysis, assess musical meaning, value and effects in various cultural contexts, and reflect on written and oral transmission of music.",True
+CMW364,return bool(True),False,False,true,Worship and its Music,"""The nature of worship and the role of music within worship in historical, theological, and cultural perspectives. Field trips to services of various traditions.""",True
+CMW390,return bool(True),False,False,True,Special Topics in Church Music and Worship,True,True

@@ -1,0 +1,4 @@
+code,prereq,antirequestics,corequisite,special prereq,course name,description,compile result
+DUTCH101,return bool(True),False,False,true,Elementary Dutch 1,The basic elements of Dutch grammar with emphasis on oral practice and pronunciation. Introduction to aspects of Dutch culture.,True
+DUTCH102,return bool('DUTCH101' in courses),False,False,True,Elementary Dutch 2,"A continuation of DUTCH10,",True
+DUTCH271,return bool(True),False,False,True,Dutch Culture and Society,"An introduction to Dutch society and culture, as it is and has been expressed in art, literature, religion, and philosophy. Political-historical, economic, and urban planning discourses will be discussed. The course explores key concepts informing Dutch cultural identities. Students will gain skills in transcultural analysis and research.",True

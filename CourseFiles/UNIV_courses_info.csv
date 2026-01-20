@@ -1,0 +1,2 @@
+code,prereq,antirequestics,corequisite,special prereq,course name,description,compile result
+UNIV101,return bool(True),False,False,true,Strategies and Skills for Academic Success,True,True

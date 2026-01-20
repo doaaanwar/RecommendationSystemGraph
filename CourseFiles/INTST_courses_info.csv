@@ -1,0 +1,2 @@
+code,prereq,antirequestics,corequisite,special prereq,course name,description,compile result
+INTST101,return bool(True),False,False,True,Introduction to International Studies,True,True

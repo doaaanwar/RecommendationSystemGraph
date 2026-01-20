@@ -1,0 +1,6 @@
+*.gpickle
+out_ai_embedding.csv
+out_ai_embedding_of_all_courses.csv
+openai_similarity.csv
+PrepareCreditGraph-ForNewCatalogAndPrereq-Copy1.ipynb
+.ipynb_checkpoints/PrepareCreditGraph-ForNewCatalogAndPrereq-Copy1-checkpoint.ipynb

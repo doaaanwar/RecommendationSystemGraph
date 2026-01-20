@@ -1,0 +1,4 @@
+code,prereq,antirequestics,corequisite,special prereq,course name,description,compile result
+CROAT101,return bool(True),False,False,True,Elementary Croatian 1,For students with little or no knowledge of Croatian. The basic elements of Croatian grammar with emphasis on oral practice and pronunciation.,True
+CROAT102,return bool('CROAT101' in courses),False,False,True,Elementary Croatian 2,"""A continuation of CROAT10,""",True
+CROAT299,return bool(True),False,False,'Department Consent',Croatian Abroad,"This immersion course provides students with an introduction to selected topics in Croatian-speaking environments. The topics range from history and culture, to language and linguistic varieties, as well as arts, architecture, and media landscapes. Course offerings include classes abroad as well as field trips.",True

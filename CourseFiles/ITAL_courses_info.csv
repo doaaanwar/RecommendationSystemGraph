@@ -1,0 +1,8 @@
+code,prereq,antirequestics,corequisite,special prereq,course name,description,compile result
+ITAL101,return bool(True),False,False,true,Introduction to Italian Language 1,An intensive study of the fundamentals of Italian grammar and conversation.,True
+ITAL102,return bool('ITAL101' in courses),('ITAL155' not in courses),False,true,Introduction to Italian Language 2,"""A continuation of ITAL101, with more emphasis on conversation and everyday uses of language.""",True
+ITAL155,return bool(True),False,False,true,Intensive Introductory Italian Language,"""This course aims to present the basic principles of the Italian language, geography, and culture in a practical and efficient way. Throughout the course, the goal of practical, communicative competence will be emphasized and cultivated via in-class activities and assignments focusing on five areas of performance: listening, speaking, reading, writing, and culture.""",True
+ITAL201,return bool(True),false,false,True,Intermediate Italian 1,"""Advanced study of grammar. Conversation sessions based on intermediate-level readings reflecting contemporary Italian life. Intensive practice in the spoken and written language.""",True
+ITAL202,return bool('in ITAL201' in courses),False,False,'in ITAL201' in courses,Intermediate Italian 2,"""A continuation of ITAL20,""",True
+ITAL251,"return bool(""ITAL202"" in courses)",False,False,True,Issues in Contemporary Italian Society,True,True
+ITAL396,return bool('ITAL202' in courses),false,False,"""Instructor Consent""",Special Topics/Directed Readings,This course gives the student an opportunity to study authors and works of special interest which are not covered in other courses.,True

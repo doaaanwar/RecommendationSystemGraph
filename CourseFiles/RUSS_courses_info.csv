@@ -1,0 +1,3 @@
+code,prereq,antirequestics,corequisite,special prereq,course name,description,compile result
+RUSS101,return bool(True),False,False,true,Elementary Russian 1,"This course aims to bring Russian language, culture, and everyday life into the classroom. Students with little or no prior knowledge are introduced to the structure of Russian and develop their listening/comprehension, speaking, reading, and writing skills. Classes are communicative and emphasize interaction in Russian.",True
+RUSS102,return bool('RUSS101' in courses),False,False,true,Elementary Russian 2,"A continuation of RUSS10,",True
